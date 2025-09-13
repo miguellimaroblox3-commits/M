@@ -1,0 +1,64 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu Primeiro Site</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    main {
+      padding: 20px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bem-vindos ao meu site</h1>
+    <p>Trabalho de Tecnologia</p>
+  </header>
+
+  <main>
+    <h2>Sobre o tema</h2>
+    <p>Esse site foi criado como parte do trabalho de Tecnologia. Aqui podemos falar sobre o tema orientado pela professora (exemplo: meio ambiente, saúde, inovação).</p>
+    
+    <h2>Imagem ilustrativa</h2>
+    <img src="https://picsum.photos/600/300" alt="Imagem exemplo">
+    
+    <h2>Links úteis</h2>
+    <ul>
+      <li><a href="https://www.google.com" target="_blank">Google</a></li>
+      <li><a href="https://www.ifes.edu.br" target="_blank">IFES</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>Site desenvolvido por Miguel e grupo - 2025</p>
+  </footer>
+</body>
+</html>
+
